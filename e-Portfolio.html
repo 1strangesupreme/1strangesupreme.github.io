@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaitanya - Personal E-Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .section-title {
+            @apply text-3xl font-bold text-gray-800 dark:text-white mb-12 text-center;
+        }
+        .section {
+            @apply py-16 md:py-24;
+        }
+        .card {
+            @apply bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300;
+        }
+        .tag {
+            @apply bg-teal-100 text-teal-800 text-xs font-medium mr-2 px-2.5 py-0.5 rounded-full dark:bg-teal-900 dark:text-teal-300;
+        }
+        /* Basic dark mode support */
+        .dark body {
+            background-color: #111827; /* gray-900 */
+            color: #d1d5db; /* gray-300 */
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-700">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white/80 dark:bg-gray-900/80 backdrop-blur-lg shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-800 dark:text-white">Chaitanya</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#about" class="text-gray-600 dark:text-gray-300 hover:text-teal-500 dark:hover:text-teal-400 transition">About</a>
+                <a href="#experience" class="text-gray-600 dark:text-gray-300 hover:text-teal-500 dark:hover:text-teal-400 transition">Experience</a>
+                <a href="#skills" class="text-gray-600 dark:text-gray-300 hover:text-teal-500 dark:hover:text-teal-400 transition">Skills</a>
+                <a href="#portfolio" class="text-gray-600 dark:text-gray-300 hover:text-teal-500 dark:hover:text-teal-400 transition">Portfolio</a>
+                <a href="#contact" class="text-gray-600 dark:text-gray-300 hover:text-teal-500 dark:hover:text-teal-400 transition">Contact</a>
+            </div>
+            <a href="#resume" class="hidden md:block bg-teal-500 text-white py-2 px-4 rounded-lg hover:bg-teal-600 transition">Resume</a>
+             <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden text-gray-800 dark:text-white">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4 space-y-2 bg-white dark:bg-gray-900">
+            <a href="#about" class="block text-gray-600 dark:text-gray-300 hover:text-teal-500 transition">About</a>
+            <a href="#experience" class="block text-gray-600 dark:text-gray-300 hover:text-teal-500 transition">Experience</a>
+            <a href="#skills" class="block text-gray-600 dark:text-gray-300 hover:text-teal-500 transition">Skills</a>
+            <a href="#portfolio" class="block text-gray-600 dark:text-gray-300 hover:text-teal-500 transition">Portfolio</a>
+            <a href="#contact" class="block text-gray-600 dark:text-gray-300 hover:text-teal-500 transition">Contact</a>
+            <a href="#resume" class="block bg-teal-500 text-white mt-2 py-2 px-4 rounded-lg hover:bg-teal-600 transition text-center">Resume</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="min-h-[80vh] flex items-center bg-white dark:bg-gray-900">
+            <div class="container mx-auto px-6 text-center">
+                <!-- Replace with your profile picture URL -->
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-800 dark:text-white mb-4">Hi, I'm T. Chaitanya</h1>
+                <p class="text-xl text-teal-600 dark:text-teal-400 font-medium mb-6">Aspiring Machine Learning Engineer</p>
+                <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">I explore and model complex data to uncover insights. Passionate about clean analysis and impactful, data-driven solutions.</p>
+                <div class="mt-8">
+                    <a href="#contact" class="bg-teal-500 text-white py-3 px-8 rounded-lg text-lg hover:bg-teal-600 transition shadow-lg">Get In Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me / Personal Information -->
+        <section id="about" class="section bg-gray-50 dark:bg-gray-900/50">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title text-teal-300">About Me</h2>
+                <div class="max-w-4xl mx-auto text-center text-lg">
+                    <p class="mb-4">Hello! I'm a passionate and driven individual currently studying Artificial Intelligence & Data Science at IIIT Sri City. I have a strong interest in Machine Learning, and I am always eager to learn new technologies and methodologies.</p>
+                    <p class="mb-4">This e-portfolio is a curation of my work, skills, and experiences throughout my academic and personal journey. Feel free to explore and get to know me better.</p>
+                    <!-- Personal Statement / Reflections -->
+                    <div class="mt-12 bg-white dark:bg-gray-800 p-8 rounded-xl shadow-lg border border-gray-100 dark:border-gray-700">
+                        <h3 class="text-2xl font-bold text-gray-800 dark:text-white mb-4">Personal Statement</h3>
+                        <p class="text-gray-600 dark:text-gray-300">My goal is to leverage my skills in Machine Learning and Artificial Intelligence to solve real-world problems and contribute to innovative projects. I am a firm believer in continuous learning and collaboration. I am currently seeking opportunities where I can apply my knowledge and grow as a professional in a dynamic environment.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="section bg-white dark:bg-gray-900">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title text-teal-300">Education</h2>
+                <div class="max-w-4xl mx-auto">
+                    <!-- Education Item 1 -->
+                    <div class="card mb-6 border-l-4 border-teal-500">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800 dark:text-white">Bachelor in Technology</h3>
+                                <p class="text-teal-600 dark:text-teal-400 font-medium">IIIT Sri City</p>
+                            </div>
+                            <span class="text-gray-500 dark:text-gray-400 font-medium">2023 - 2027</span>
+                        </div>
+                        <p class="mt-2 text-gray-600 dark:text-gray-300">GPA: 7.5 / 10</p>
+                        <p class="mt-2 text-gray-600 dark:text-gray-300">Relevant Coursework: DSA, Machine Learning, Deep Learning, Data analytics</p>
+                    </div>
+                    <!-- Education Item 2 (e.g., High School) -->
+                    <div class="card border-l-4 border-teal-500">
+                         <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800 dark:text-white">High School</h3>
+                                <p class="text-teal-600 dark:text-teal-400 font-medium">Lakshya International School</p>
+                            </div>
+                            <span class="text-gray-500 dark:text-gray-400 font-medium">2017 - 2023</span>
+                        </div>
+                        <p class="mt-2 text-gray-600 dark:text-gray-300">Ranked 17 in my state for International Maths Olympiad </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section bg-gray-50 dark:bg-gray-900/50">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title text-teal-300">My Skills</h2>
+                <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-12 text-center">
+                    <!-- Technical Skills -->
+                    <div>
+                        <div class="flex items-center justify-center mb-4 bg-teal-100 dark:bg-teal-900 w-16 h-16 mx-auto rounded-full">
+                            <i data-lucide="code" class="text-teal-500 w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 dark:text-white mb-4">Technical Skills</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Python, SQL, Machine Learning, Deep Learning, Big Data Analysis, Generative A.I</p>
+                    </div>
+                    <!-- Soft Skills -->
+                    <div>
+                        <div class="flex items-center justify-center mb-4 bg-teal-100 dark:bg-teal-900 w-16 h-16 mx-auto rounded-full">
+                            <i data-lucide="users" class="text-teal-500 w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 dark:text-white mb-4">Soft Skills</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Communication, Teamwork & Collaboration, Problem Solving, Adaptability, Time Management</p>
+                    </div>
+                    <!-- Tools & Technologies -->
+                    <div>
+                        <div class="flex items-center justify-center mb-4 bg-teal-100 dark:bg-teal-900 w-16 h-16 mx-auto rounded-full">
+                            <i data-lucide="tool" class="text-teal-500 w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 dark:text-white mb-4">Tools & Frameworks</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Git & GitHub, VS Code, Jupyter, Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch, Docker</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Experience / Projects -->
+        <section id="experience" class="section bg-white dark:bg-gray-900">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title text-teal-300">Experience & Projects</h2>
+                <div class="max-w-4xl mx-auto space-y-8">
+                    <!-- Job/Internship 1 -->
+                    <!--div class="card">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800 dark:text-white">[Job Title / Intern]</h3>
+                                <p class="text-teal-600 dark:text-teal-400 font-medium">[Company Name] - [Location]</p>
+                            </div>
+                             <span class="text-gray-500 dark:text-gray-400 font-medium">[Start Date] - [End Date]</span>
+                        </div>
+                        <ul class="mt-4 list-disc list-inside text-gray-600 dark:text-gray-300 space-y-2">
+                            <li>Describe your key responsibility or accomplishment here. Use action verbs.</li>
+                            <li>Quantify your achievements whenever possible (e.g., "Increased efficiency by 15%").</li>
+                            <li>Mention the technologies or skills you used in this role.</li>
+                        </ul>
+                    </div-->
+                    <!-- Project 1 -->
+                     <div class="card">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800 dark:text-white">Bike Sharing Demand Prediction</h3>
+                                <p class="text-teal-600 dark:text-teal-400 font-medium">Personal Project</p>
+                            </div>
+                            <div class="flex space-x-4">
+                                <a href="#" target="_blank" class="text-gray-500 dark:text-gray-400 hover:text-teal-500 dark:hover:text-teal-400"><i data-lucide="github"></i></a>
+                                <a href="#" target="_blank" class="text-gray-500 dark:text-gray-400 hover:text-teal-500 dark:hover:text-teal-400"><i data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                         <div class="mt-2">
+                            <span class="tag text-teal-700">Tools: Python, Pandas, Scikit-learn, XGBoost, Matplotlib, Seaborn</span>
+                         </div>
+                        <ul class="mt-4 list-disc list-inside text-gray-600 dark:text-gray-300 space-y-2">
+                            <li>Developed a machine learning model to predict hourly bike rental demand using historical data</li>
+                            <li>Performed extensive data preprocessing and feature engineering (e.g: encoding categorical variables, handling outliers).</li>
+                            <li>Evaluated multiple models (Linear Regression, Random Forest, XGBoost)</li>
+                            <li>Addressed challenges such as overfitting and high variance in data by applying ensemble methods and regularization techniques.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Awards -->
+        <section id="achievements" class="section bg-gray-50 dark:bg-gray-900/50">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title text-teal-300">Achievements & Awards</h2>
+                <div class="max-w-4xl mx-auto">
+                    <ul class="space-y-4">
+                        <!-- Award 1 -->
+                        <li class="card flex items-center">
+                            <i data-lucide="award" class="text-teal-500 w-8 h-8 mr-4"></i>
+                            <div>
+                                <h3 class="font-bold text-lg text-gray-800 dark:text-white">Had a 50 day streak in LeetCode</h3>
+                                <p class="text-gray-600 dark:text-gray-300">LeetCode - 2025</p>
+                            </div>
+                        </li>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Samples of Work / Portfolio -->
+        <section id="portfolio" class="section bg-white dark:bg-gray-900">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title text-teal-300">Samples of My Work</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Portfolio Item 1 -->
+                    <div class="card overflow-hidden group">
+                        <div class="relative">
+                            <img src="https://placehold.co/600x400/111827/14B8A6?text=Project+1" alt="Project 1" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                            <div class="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                <a href="#" class="text-white mx-2 hover:text-teal-400"><i data-lucide="github" class="w-8 h-8"></i></a>
+                                <a href="#" class="text-white mx-2 hover:text-teal-400"><i data-lucide="external-link" class="w-8 h-8"></i></a>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-gray-800 dark:text-white"> Bike Sharing Demand Prediction</h3>
+                            <p class="text-gray-600 dark:text-gray-300 mb-4">forecast the number of bike rentals at a given time based on historical data and external factors.</p>
+                            <div class="mt-auto">
+                                <span class="tag text-teal-300">Python</span>
+                                <span class="tag text-teal-300">TensorFlow</span>
+                                <span class="tag text-teal-300">Seaborn</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Portfolio Item 2 -->
+                    <div class="card overflow-hidden group">
+                        <div class="relative">
+                            <img src="https://placehold.co/600x400/111827/14B8A6?text=Project+2" alt="Project 2" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                             <div class="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                <a href="#" class="text-white mx-2 hover:text-teal-400"><i data-lucide="github" class="w-8 h-8"></i></a>
+                                <a href="#" class="text-white mx-2 hover:text-teal-400"><i data-lucide="external-link" class="w-8 h-8"></i></a>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-gray-800 dark:text-white">Diabetes Prediction</h3>
+                            <p class="text-gray-600 dark:text-gray-300 mb-4">predict whether an individual is likely to have diabetes based on medical data such as glucose level, BMI, age, and blood pressure..</p>
+                            <div class="mt-auto">
+                                <span class="tag text-teal-300">NumPy</span>
+                                <span class="tag text-teal-300">Matplotlib</span>
+                                <span class="tag text-teal-300">XGBoost</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Portfolio Item 3 -->
+                    <div class="card overflow-hidden group">
+                        <div class="relative">
+                            <img src="https://placehold.co/600x400/111827/14B8A6?text=Project+3" alt="Project 3" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                             <div class="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                <a href="#" class="text-white mx-2 hover:text-teal-400"><i data-lucide="github" class="w-8 h-8"></i></a>
+                                <a href="#" class="text-white mx-2 hover:text-teal-400"><i data-lucide="external-link" class="w-8 h-8"></i></a>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-gray-800 dark:text-white">No of Orders prediction</h3>
+                            <p class="text-gray-600 dark:text-gray-300 mb-4">Predicting the number of customer orders for a product or service using historical data and estimates future order volumes</p>
+                             <div class="mt-auto">
+                                <span class="tag text-teal-300">Python</span>
+                                <span class="tag text-teal-300">Pandas</span>
+                                <span class="tag text-teal-300">Scikit Learn</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Extracurricular & Volunteering -->
+        <section id="extracurricular" class="section bg-gray-50 dark:bg-gray-900/50">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title text-teal-300">Extracurricular & Volunteering</h2>
+                <div class="max-w-4xl mx-auto space-y-6">
+                    <!-- Activity 1 -->
+                    <div class="card">
+                        <h3 class="text-xl font-bold text-gray-800 dark:text-white">Member</h3>
+                        <p class="text-teal-600 dark:text-teal-400 font-medium">Epoch Club</p>
+                        <span class="text-gray-500 dark:text-gray-800 text-sm ">2024- Present</span>
+                        <p class="mt-2 text-gray-600 dark:text-gray-300">Hands on experience in real world problems</p>
+                    </div>
+                    <!-- Activity 2 -->
+                    <div class="card">
+                        <h3 class="text-xl font-bold text-gray-800 dark:text-white">Event crew</h3>
+                        <p class="text-teal-600 dark:text-teal-400 font-medium">Abhisarga</p>
+                        <span class="text-gray-500 dark:text-gray-800 text-sm">2024</span>
+                        <p class="mt-2 text-gray-600 dark:text-gray-300">Event management</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume & References -->
+        <section id="resume" class="section bg-gray-800 dark:bg-black text-white">
+            <div class="container mx-auto px-6 text-center">
+                 <h2 class="text-3xl font-bold mb-4">My Resume</h2>
+                 <p class="max-w-2xl mx-auto mb-8">For a more detailed look at my experience and qualifications, please download my resume. References are available upon request.</p>
+                 <!-- Link to your resume file (e.g., a PDF in your GitHub repo) -->
+                 <a href="path/to/your/resume.pdf" download class="bg-teal-500 text-white font-bold py-3 px-8 rounded-lg hover:bg-teal-600 transition shadow-lg">Download Resume</a>
+            </div>
+        </section>
+
+        <!-- Contact / Links -->
+        <section id="contact" class="section bg-white dark:bg-gray-900">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title text-teal-300">Get In Touch</h2>
+                <div class="max-w-lg mx-auto text-center">
+                    <p class="text-lg mb-8 text-teal-800">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions. Feel free to reach out to me.</p>
+                     <p class="text-lg font-semibold text-teal-600 dark:text-teal-400 mb-8">chaitanya.t23@iiits.in</p>
+                    <!-- Social Links -->
+                    <div class="flex justify-center space-x-6">
+                        <a href="[your-linkedin-url]" target="_blank" class="text-gray-500 dark:text-gray-400 hover:text-teal-500 dark:hover:text-teal-400 transition">
+                            <i data-lucide="linkedin" class="w-8 h-8"></i>
+                        </a>
+                        <a href="[your-github-url]" target="_blank" class="text-gray-500 dark:text-gray-400 hover:text-teal-500 dark:hover:text-teal-400 transition">
+                            <i data-lucide="github" class="w-8 h-8"></i>
+                        </a>
+                        <a href="[your-twitter-url]" target="_blank" class="text-gray-500 dark:text-gray-400 hover:text-teal-500 dark:hover:text-teal-400 transition">
+                           <i data-lucide="twitter" class="w-8 h-8"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 dark:bg-black text-gray-400 py-6">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Chaitanya. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Close mobile menu when a link is clicked
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Simple dark mode toggle example (optional)
+        // You could add a button to toggle this
+        // if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        //    document.documentElement.classList.add('dark');
+        // }
+    </script>
+</body>
+</html>
+
